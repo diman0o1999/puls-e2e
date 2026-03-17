@@ -1,0 +1,9 @@
+node_modules/
+.auth/
+screenshots/
+test-results/
+playwright-report/
+e2e/report/
+*.log
+.DS_Store
+._*

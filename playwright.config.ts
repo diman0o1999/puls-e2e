@@ -24,7 +24,8 @@ export default defineConfig({
   ],
 
   use: {
-    baseURL: process.env.BASE_URL || "http://localhost:3051",
+    baseURL: process.env.BASE_URL || "https://puls.local",
+    ignoreHTTPSErrors: true,
     viewport: { width: 1440, height: 900 },
     deviceScaleFactor: 2,
     trace: "on-first-retry",
